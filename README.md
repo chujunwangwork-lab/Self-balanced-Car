@@ -16,9 +16,8 @@ This project is a self-balancing car built with **ESP32** and **MPU6050**. The r
 * `MPU6050_light` (angle calculation and offset calibration)
 
 ### Setup & Flashing Instructions
-1. **Clone the repository**
-   
-       git clone [https://github.com/chujunwangwork-lab/Self-balanced-Car.git](https://github.com/chujunwangwork-lab/Self-balanced-Car.git)
+1. **Clone the repository**   
+git clone https://github.com/chujunwangwork-lab/Self-balanced-Car.git
 
 2. **Open the project**
    Open the cloned folder in VS Code and ensure the **PlatformIO IDE** extension is installed.
